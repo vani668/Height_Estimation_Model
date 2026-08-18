@@ -1,0 +1,110 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    min-height:100vh;
+}
+
+/* Navbar */
+.navbar{
+    background:#0f172a;
+    padding:15px;
+}
+
+.navbar-brand{
+    color:white !important;
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* Cards */
+.main-card,
+.result-card,
+.container-box{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* Headings */
+.title{
+    color:#2563eb;
+    font-weight:700;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* Accuracy */
+.accuracy-box,
+.accuracy{
+    background:#eff6ff;
+    border-left:5px solid #2563eb;
+    padding:15px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+/* Form */
+.form-control,
+.form-select{
+    border-radius:10px;
+    padding:12px;
+}
+
+/* Buttons */
+.btn-custom{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-custom:hover{
+    background:#1d4ed8;
+    color:white;
+}
+
+/* Prediction Box */
+.prediction-box{
+    background:#ecfdf5;
+    border-left:5px solid #10b981;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.prediction-box h1{
+    color:#10b981;
+    font-size:42px;
+    font-weight:bold;
+}
+
+/* Tables */
+.table{
+    margin-top:20px;
+}
+
+/* Footer */
+.footer{
+    color:white;
+    text-align:center;
+    margin-top:30px;
+    padding-bottom:20px;
+}
+
+/* Chart */
+.chart-img{
+    width:100%;
+    border-radius:15px;
+    margin-top:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
